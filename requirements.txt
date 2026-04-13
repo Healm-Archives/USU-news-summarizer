@@ -1,0 +1,7 @@
+pip install 
+torch
+transformers
+flask
+flask-cors
+numpy
+pandas
